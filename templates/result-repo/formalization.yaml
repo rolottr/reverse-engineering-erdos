@@ -1,0 +1,73 @@
+# Metadata for formal-proof registries such as Palomar.
+# Validate against the current schema before submitting:
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# Agents prepare this file only; a human reviews and submits each registry entry.
+version: "v0.4"
+
+project:
+  name: "<Title: What Is Proved (Erdős Problem #1169)>"
+  description: >-
+    <Concise description of what is formalized, the exact upstream declaration settled
+    at its pinned commit SHA, and what remains open.>
+  authors:
+    - "<GitHub handle>"
+  responsible_maintainers:
+    - "<GitHub handle>"
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["<math.CO | math.NT | math.LO | math.MG>"]
+  msc2020: ["<e.g., 11B75 | 05C55 | 03E02>"]
+
+sources:
+  - title: "Erdős Problem #<N>"
+    type: "web discussion"
+    location: "https://www.erdosproblems.com/<N>"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+  - title: "Formal Conjectures: FormalConjectures/ErdosProblems/<N>.lean"
+    contributors:
+      - name: "The Formal Conjectures Authors"
+        role: "formal-statement-author"
+    type: "other"
+    location: "https://github.com/google-deepmind/formal-conjectures/blob/<COMMIT_SHA>/FormalConjectures/ErdosProblems/<N>.lean"
+    relationship: "other"
+    license: "Apache-2.0"
+    note: "Source of pinned formal statement Erdos<N>.erdos_<N> at commit <COMMIT_SHA>."
+  # Add every paper, preprint, or vendored Lean library used, with exact URL, commit SHA, and license.
+
+status:
+  scope: >-
+    <Exact scope proved (full vs part/variant; unconditional vs relative consistency) and what remains open.>
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["<model names and versions used>"]
+      tool_setup: >-
+        <Describe CLIs used (Codex CLI, Claude Code, Antigravity CLI) and mechanical checks
+        (leanchecker, GateAudit.lean, comparator, one-sided mutation control, second kernel).>
+  notes: >-
+    <Describe what humans inspected, or explicitly state "no human mathematical review".>
+
+fidelity:
+  divergences: >-
+    <List any differences from the upstream Formal Conjectures statement, or
+    "none: kernel-checked definitional equality in UpstreamCheck.lean with passing mutation control".>
+
+review:
+  status: "<self-assessed | reviewed>"
+  reviewers: ["<independent model families / human reviewers>"]
+  notes: >-
+    <Summarize blind and hostile referee passes and confirm zero open GAP items.>
+
+alignment:
+  namespace: "Erdos1169Proof"
+  statements:
+    - source: "Erdos1169.erdos_1169"
+      lean: "Erdos1169Proof.erdos_1169"
+      module: "Solution"
+      status: "proved"

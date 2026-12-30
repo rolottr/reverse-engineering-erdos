@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Lean / Lake
+.lake/
+lake-packages/
+*.olean
+*.ilean
+
+# Campaign workspace: private by design, never part of this repository or of a public result repository.
+#   research/<N>/{prior_work.json, prior_work.md, BLACKBOARD.md, LEMMA_MAP.md, positive/, negative/, reviews/}
+#   research/attempts.tsv
+# Skeletons for these files are tracked under templates/ and are not affected.
+/research/
+/work/
+/vendor-cache/
+
+# Local run state: never commit private runs, receipts in progress, or seat output
+runs/
+wt/
+_runs/
+logs/
+*.log
+.cache/
+vendor-forcing/
+
+# Local configuration and secrets
+swarm.json
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Fetched third-party pages and scratch downloads (untrusted data, not source)
+.fetch-cache/
+tmp/
+*.tmp
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

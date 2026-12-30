@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "problem",
+      "name": "Erdős Problems",
+      "url": "https://www.erdosproblems.com/{n}",
+      "access": "Status badges and problem comments frozen on 2026-10-06. Named AI crawlers are blocked by robots.txt. Use --skip-problem-page for agents and arrange a paced human reference check.",
+      "robots_url": "https://www.erdosproblems.com/robots.txt"
+    },
+    {
+      "id": "database",
+      "name": "Community database",
+      "url": "https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml"
+    },
+    {
+      "id": "ledger",
+      "name": "Erdős Ledger",
+      "url": "https://erdosledger.com/api/problems/{n}",
+      "open_url": "https://erdosledger.com/api/open"
+    },
+    {
+      "id": "tracker",
+      "name": "Erdős Problems AI",
+      "url": "https://erdosproblems.ai/problems/{n}",
+      "index_url": "https://erdosproblems.ai/api/v1/problems",
+      "discussion_url": "https://erdosproblems.ai/api/v1/problems/{n}/discussion"
+    },
+    {
+      "id": "daily",
+      "name": "Erdős Problem a Day",
+      "url": "https://erdosproblemaday.com/problem/{n}",
+      "report_url": "https://erdosproblemaday.com/report/{n}"
+    },
+    {
+      "id": "mining",
+      "name": "MathMining",
+      "url": "https://mathmining.xyz/"
+    },
+    {
+      "id": "statement",
+      "name": "google-deepmind/formal-conjectures",
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/{n}.lean",
+      "index_url": "https://api.github.com/repos/google-deepmind/formal-conjectures/git/trees/main?recursive=1"
+    },
+    {
+      "id": "upstream",
+      "name": "Formal statement issues and PRs",
+      "url": "https://api.github.com/repos/google-deepmind/formal-conjectures/pulls",
+      "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+      "id": "review",
+      "name": "Formal conjectures AI review",
+      "url": "https://api.github.com/repos/BoltonBailey/formal-conjectures-ai-review/pulls",
+      "repo": "BoltonBailey/formal-conjectures-ai-review",
+      "audits_url": "https://api.github.com/repos/BoltonBailey/formal-conjectures-ai-review/contents/audits/FormalConjectures/ErdosProblems/{n}"
+    },
+    {
+      "id": "palomar",
+      "name": "Palomar Registry",
+      "url": "https://data.palomar-registry.org/api/v1/results"
+    },
+    {
+      "id": "repos",
+      "name": "GitHub repositories",
+      "url": "https://api.github.com/search/repositories"
+    },
+    {
+      "id": "code",
+      "name": "GitHub Lean code",
+      "url": "https://api.github.com/search/code"
+    },
+    {
+      "id": "math",
+      "name": "openai/math",
+      "url": "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+      "index_url": "https://raw.githubusercontent.com/openai/math/main/lean/formalization.yaml"
+    },
+    {
+      "id": "hexagon",
+      "name": "Hexagon Math",
+      "url": "https://hexagonmath.org/search"
+    },
+    {
+      "id": "agents",
+      "name": "lefttosolve2/open-math-agents",
+      "url": "https://api.github.com/search/code"
+    },
+    {
+      "id": "epoch",
+      "name": "Epoch benchmarks",
+      "url": "https://raw.githubusercontent.com/epoch-research/LeanOpenProblems-results/HEAD/README.md"
+    },
+    {
+      "id": "oeis",
+      "name": "OEIS",
+      "url": "https://oeis.org/search"
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv",
+      "url": "https://export.arxiv.org/api/query"
+    },
+    {
+      "id": "zenodo",
+      "name": "Zenodo",
+      "url": "https://zenodo.org/api/records"
+    },
+    {
+      "id": "overflow",
+      "name": "MathOverflow",
+      "url": "https://api.stackexchange.com/2.3/search/advanced"
+    }
+  ]
+}

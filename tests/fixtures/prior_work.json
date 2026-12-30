@@ -1,0 +1,240 @@
+{
+  "problem": [
+    "<h1>Problem #{n}</h1> A000001"
+  ],
+  "database": [
+    "- number: \"{n}\"\n  status:\n    state: \"open\"\n  formalized:\n    state: \"yes\"\n  oeis: [A000001]\n"
+  ],
+  "ledger": [
+    {
+      "id": "{n}",
+      "status": "partial",
+      "parts": [
+        {
+          "name": "special case",
+          "status": "proved"
+        }
+      ],
+      "claims": [
+        {
+          "title": "Bound",
+          "claim": "partial",
+          "links": [
+            {
+              "url": "https://example.org/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "{n}",
+      "current": {
+        "title": "Best known",
+        "math": "≤ 10"
+      }
+    }
+  ],
+  "tracker": [
+    "<h1>Problem {n}</h1><p>Claimed</p>",
+    {
+      "repoClaims": [
+        {
+          "claim": {
+            "title": "example",
+            "status": "partial",
+            "links": [
+              {
+                "url": "https://example.org/"
+              }
+            ]
+          }
+        }
+      ],
+      "claims": []
+    }
+  ],
+  "daily": [
+    "<h1>Problem {n}</h1><a href=\"/submission/abc\">Attempt</a>",
+    "<h1>Working report for problem {n}</h1>"
+  ],
+  "mining": [
+    "const RAW = `abc|{n}|2025-01-01|sample|proof|pending`; const NOORIG = {\"abc\":\"duplicate\"};"
+  ],
+  "statement": [
+    "theorem erdos_{n} : True := trivial"
+  ],
+  "upstream": [
+    [
+      {
+        "number": 1,
+        "title": "Erdos {n}",
+        "html_url": "https://example.org/"
+      }
+    ],
+    {
+      "incomplete_results": false,
+      "total_count": 0,
+      "items": []
+    }
+  ],
+  "review": [
+    [
+      {
+        "name": "audit.md",
+        "html_url": "https://example.org/"
+      }
+    ],
+    [
+      {
+        "number": 2,
+        "title": "Batch",
+        "html_url": "https://example.org/"
+      }
+    ],
+    [
+      {
+        "filename": "audits/FormalConjectures/ErdosProblems/{n}/audit.md"
+      }
+    ],
+    {
+      "incomplete_results": false,
+      "total_count": 0,
+      "items": []
+    }
+  ],
+  "palomar": [
+    {
+      "entries": [
+        {
+          "title": "Erdős #{n}",
+          "path": "entry.html"
+        }
+      ],
+      "next": "x"
+    },
+    {
+      "entries": []
+    }
+  ],
+  "repos": [
+    {
+      "incomplete_results": false,
+      "total_count": 1,
+      "items": [
+        {
+          "full_name": "example/erdos-{n}",
+          "html_url": "https://example.org/"
+        }
+      ]
+    },
+    {
+      "incomplete_results": false,
+      "total_count": 1,
+      "items": [
+        {
+          "full_name": "example/erdos{n}",
+          "html_url": "https://example.org/erdos{n}"
+        }
+      ]
+    },
+    {
+      "incomplete_results": false,
+      "total_count": 1,
+      "items": [
+        {
+          "full_name": "example/erdos_{n}",
+          "html_url": "https://example.org/erdos_{n}"
+        }
+      ]
+    }
+  ],
+  "code": [
+    {
+      "incomplete_results": false,
+      "total_count": 1,
+      "items": [
+        {
+          "path": "Erdos_{n}.lean",
+          "html_url": "https://example.org/"
+        }
+      ]
+    }
+  ],
+  "math": [
+    "# Erdős Problem {n}\n",
+    null
+  ],
+  "hexagon": [
+    "<span class=\"result-count\">1</span><article><h3><a href=\"/xyz\">Erdős Problem {n}</a></h3></article>",
+    "<span class=\"result-count\">0</span>",
+    "<span class=\"result-count\">0</span>",
+    "<span class=\"result-count\">0</span>"
+  ],
+  "agents": [
+    {
+      "incomplete_results": false,
+      "total_count": 1,
+      "items": [
+        {
+          "path": "proofs/ErdosProblems/{n}.lean",
+          "html_url": "https://example.org/"
+        }
+      ]
+    },
+    {
+      "incomplete_results": false,
+      "total_count": 0,
+      "items": []
+    }
+  ],
+  "epoch": [
+    "|Run|Accepted|\n|sample|1 (erdos_{n})|"
+  ],
+  "oeis": [
+    [],
+    [
+      {
+        "number": 1,
+        "name": "Example sequence"
+      }
+    ]
+  ],
+  "arxiv": [
+    "<feed xmlns=\"http://www.w3.org/2005/Atom\"><entry><id>https://example.org/</id><title>Preprint</title></entry></feed>"
+  ],
+  "zenodo": [
+    {
+      "hits": {
+        "total": 1,
+        "hits": [
+          {
+            "id": 1,
+            "metadata": {
+              "title": "Example deposit"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "overflow": [
+    {
+      "items": [
+        {
+          "link": "https://example.org/",
+          "title": "Erdos problem {n}"
+        }
+      ],
+      "has_more": false
+    },
+    {
+      "items": [],
+      "has_more": false
+    },
+    {
+      "items": [],
+      "has_more": false
+    }
+  ]
+}

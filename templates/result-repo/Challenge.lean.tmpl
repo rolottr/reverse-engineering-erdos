@@ -1,0 +1,25 @@
+/-
+Minimal, mathematician-auditable Challenge template for Palomar Registry / Comparator.
+
+MATERIALIZATION RULE:
+Copy `Challenge.lean.tmpl` to `Challenge.lean` inside your standalone result repository and
+replace `TargetProp` with the exact closed proposition for Erdős #<N> (matching `Solution.lean`).
+Keep `Challenge.lean` tiny, self-contained, and free of proof scripts.
+
+IMPORTANT: `Challenge.lean` and `Solution.lean` declare the same theorem name (`Erdos1169Proof.erdos_1169`)
+so `leanprover/comparator` can compare them in two SEPARATE environments. Never import `Challenge`
+and `Solution` together in the same Lean module or `GateAudit.lean` invocation.
+-/
+import Mathlib
+
+namespace Erdos1169Proof
+
+/-- Replace with the exact problem proposition (definitionally equal to `Solution.lean`). -/
+def TargetProp : Prop :=
+  True -- REPLACE with the exact closed proposition for Erdős #<N>
+
+/-- The challenge declaration checked by `leanprover/comparator` against `Solution.lean`. -/
+theorem erdos_1169 : TargetProp := by
+  sorry
+
+end Erdos1169Proof

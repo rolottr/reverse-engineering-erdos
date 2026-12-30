@@ -1,0 +1,25 @@
+/-
+Dual-Stub Lean 4 Template (`DualTarget.lean.tmpl`).
+
+MATERIALIZATION RULE (mandatory before writing any proof step):
+Copy this template into two isolated scratch files and remove the unused stub from each:
+  1. `research/<N>/positive/Target.lean`:   DELETE `target.disproof`, prove `target`.
+  2. `research/<N>/negative/Disproof.lean`: DELETE `target`, prove `target.disproof`.
+Never leave both stubs in one compiled file or import one stub into the other.
+
+Replace `1169` / `Erdos1169.erdos_1169` with your pinned upstream declaration
+(import `FormalConjectures.ErdosProblems.«<N>»` at a pinned commit SHA).
+-/
+import FormalConjectures.ErdosProblems.«1169»
+
+namespace Erdos1169.DualStub
+
+/-- Positive stub: takes its type verbatim from the pinned upstream declaration. -/
+theorem target : type_of% @Erdos1169.erdos_1169 := by
+  sorry
+
+/-- Disproof stub: exact negation of the pinned upstream declaration. -/
+theorem target.disproof : ¬ (type_of% @Erdos1169.erdos_1169) := by
+  sorry
+
+end Erdos1169.DualStub

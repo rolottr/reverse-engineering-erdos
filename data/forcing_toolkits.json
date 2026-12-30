@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "repositories": [
+    {
+      "id": "openai-math",
+      "url": "https://github.com/openai/math",
+      "commit_sha": "0364b3e06d1c3b91010358658966a9ae79491f15",
+      "license_spdx": "Apache-2.0",
+      "toolchains": {
+        "lean/lean-toolchain": "leanprover/lean4:v4.34.1"
+      },
+      "sparse_paths": [
+        "/LICENSE",
+        "/README.md",
+        "/CONTENTS.md",
+        "/history.md",
+        "/lean/LICENSE",
+        "/lean/lean-toolchain",
+        "/lean/lakefile.lean",
+        "/lean/lake-manifest.json",
+        "/lean/docs/244.md",
+        "/lean/ComparatorChallenges/PartitionConsistency.lean",
+        "/lean/ComparatorChallenges/PartitionPrinciple.lean",
+        "/lean/OAI/SetTheory/",
+        "/lean/OAI/Logic/",
+        "/lean/OAI/ModelTheory/"
+      ],
+      "license_and_notice_files": [
+        "LICENSE",
+        "lean/LICENSE"
+      ]
+    },
+    {
+      "id": "open-coloring-axiom",
+      "url": "https://github.com/fireflySentinel-experiments/open-coloring-axiom",
+      "commit_sha": "96eb8f8aa99b2a216ca4a0c488bdcd4c2c8d3d25",
+      "license_spdx": "Apache-2.0",
+      "toolchains": {
+        "lean/lean-toolchain": "leanprover/lean4:v4.36.0"
+      },
+      "license_and_notice_files": [
+        "LICENSE",
+        "lean/LICENSE-OAI"
+      ]
+    },
+    {
+      "id": "YesMetaZFC",
+      "url": "https://github.com/lanxinge/YesMetaZFC",
+      "commit_sha": "7c3c00a3e12d30cc6026a53c7613f764ed708cc8",
+      "license_spdx": "Apache-2.0",
+      "toolchains": {
+        "lean-toolchain": "leanprover/lean4:v4.37.1",
+        "MathlibBridge/lean-toolchain": "leanprover/lean4:v4.37.1"
+      },
+      "license_and_notice_files": [
+        "LICENSE",
+        "NOTICE"
+      ]
+    },
+    {
+      "id": "InfinitaryCombinatorics",
+      "url": "https://github.com/EgoFakeFantasy/InfinitaryCombinatorics",
+      "commit_sha": "3f3dc44b6e7f28cce6e8144c4fe166e3a8cf2656",
+      "license_spdx": "Apache-2.0 (scoped; see NOTICE)",
+      "toolchains": {
+        "lean-toolchain": "leanprover/lean4:v4.37.1",
+        "Jensen/lean-toolchain": "leanprover/lean4:v4.37.1",
+        "Principles/Suslin/lean-toolchain": "leanprover/lean4:v4.37.1",
+        "Forcing/CountableSupport/lean-toolchain": "leanprover/lean4:v4.37.1"
+      },
+      "license_and_notice_files": [
+        "LICENSE",
+        "NOTICE",
+        "docs/Atlas-LICENSE",
+        "docs/PCF-LICENSE",
+        "Principles/Suslin/LICENSE-YesMetaZFC",
+        "Principles/Suslin/NOTICE-YesMetaZFC"
+      ]
+    },
+    {
+      "id": "dotcsv-ErdosProblems",
+      "url": "https://github.com/dotcsv/ErdosProblems",
+      "commit_sha": "efbf9a1aee8aa74fde1d88ffca8554f38b807448",
+      "license_spdx": "Apache-2.0 (per-problem directories; no root LICENSE)",
+      "toolchains": {
+        "problems/918/lean/lean-toolchain": "leanprover/lean4:v4.37.1",
+        "problems/919/lean/lean-toolchain": "leanprover/lean4:v4.37.1",
+        "problems/1168/lean/lean-toolchain": "leanprover/lean4:v4.37.1",
+        "problems/1168/character/lean/lean-toolchain": "leanprover/lean4:v4.37.1",
+        "problems/1218/lean/lean-toolchain": "leanprover/lean4:v4.37.1",
+        "problems/1170/proof/lean/README.md (documented pin)": "leanprover/lean4:v4.32.0 (Mathlib 81a5d257c8e4)",
+        "problems/25/lean/*/lean-toolchain": "leanprover/lean4:v4.37.0"
+      },
+      "license_and_notice_files": [
+        "problems/918/lean/LICENSE",
+        "problems/918/lean/NOTICE",
+        "problems/919/lean/LICENSE",
+        "problems/919/lean/NOTICE",
+        "problems/1168/lean/LICENSE",
+        "problems/1168/lean/NOTICE",
+        "problems/1218/checks/LICENSE"
+      ]
+    },
+    {
+      "id": "erdos-1176",
+      "url": "https://github.com/jrusakie/erdos-1176",
+      "commit_sha": "495651ea9b38b0b8c4b0800fd67cf4cb9d093890",
+      "license_spdx": "Apache-2.0",
+      "toolchains": {
+        "lean/lean-toolchain": "leanprover/lean4:v4.34.1"
+      },
+      "license_and_notice_files": [
+        "LICENSE",
+        "NOTICE"
+      ]
+    },
+    {
+      "id": "erdos-1167",
+      "url": "https://github.com/jrusakie/erdos-1167",
+      "commit_sha": "b24ac50385ee448d794f1870cfe92898f8ebda86",
+      "license_spdx": "Apache-2.0",
+      "toolchains": {
+        "1167/lean/lean-toolchain": "leanprover/lean4:v4.34.1",
+        "1167/bridge/lean-toolchain": "leanprover/lean4:v4.36.0"
+      },
+      "license_and_notice_files": [
+        "1167/LICENSE",
+        "1167/NOTICE",
+        "1167/lean/vendor/LICENSE",
+        "1167/lean/vendor/NOTICE",
+        "1167/lean/vendor/Puente/NOTICE-1176"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2979 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot_date_utc": "2026-12-30",
+  "description": "Problems carrying an open-type status in teorth/erdosproblems (open, open (Lean), verifiable, falsifiable, decidable, not provable, not disprovable) that are absent from Erdős Ledger /api/open (group == 'open') because Ledger classifies them as settled (proved, disproved, solved, independent) or claimed.",
+  "sources": {
+    "teorth_problems_yaml": "https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml",
+    "erdosledger_problems": {
+      "url": "https://erdosledger.com/api/problems",
+      "as_of": "2026-12-26",
+      "release_sha": "9bb162059bdbf36ddfdc4f097f2b4684fc78dcbc",
+      "total": 1221
+    }
+  },
+  "summary": {
+    "total_excluded": 245,
+    "by_ledger_status": {
+      "proved": 82,
+      "solved": 47,
+      "claimed": 78,
+      "disproved": 35,
+      "independent": 3
+    },
+    "by_teorth_status": {
+      "open (Lean)": 81,
+      "open": 136,
+      "falsifiable": 6,
+      "verifiable": 3,
+      "falsifiable (Lean)": 3,
+      "not provable": 4,
+      "not disprovable": 5,
+      "decidable": 4,
+      "not provable (Lean)": 1,
+      "decidable (Lean)": 1,
+      "not disprovable (Lean)": 1
+    }
+  },
+  "problems": [
+    {
+      "id": 3,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$5000",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/3",
+        "erdosledger": "https://erdosledger.com/problems/3"
+      }
+    },
+    {
+      "id": 12,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/12",
+        "erdosledger": "https://erdosledger.com/problems/12"
+      }
+    },
+    {
+      "id": 18,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$250",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/18",
+        "erdosledger": "https://erdosledger.com/problems/18"
+      }
+    },
+    {
+      "id": 20,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$1000",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/20",
+        "erdosledger": "https://erdosledger.com/problems/20"
+      }
+    },
+    {
+      "id": 36,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/36",
+        "erdosledger": "https://erdosledger.com/problems/36"
+      }
+    },
+    {
+      "id": 52,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$250",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/52",
+        "erdosledger": "https://erdosledger.com/problems/52"
+      }
+    },
+    {
+      "id": 60,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/60",
+        "erdosledger": "https://erdosledger.com/problems/60"
+      }
+    },
+    {
+      "id": 66,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$500",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/66",
+        "erdosledger": "https://erdosledger.com/problems/66"
+      }
+    },
+    {
+      "id": 75,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/75",
+        "erdosledger": "https://erdosledger.com/problems/75"
+      }
+    },
+    {
+      "id": 82,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/82",
+        "erdosledger": "https://erdosledger.com/problems/82"
+      }
+    },
+    {
+      "id": 89,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": "$500",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/89",
+        "erdosledger": "https://erdosledger.com/problems/89"
+      }
+    },
+    {
+      "id": 98,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/98",
+        "erdosledger": "https://erdosledger.com/problems/98"
+      }
+    },
+    {
+      "id": 99,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": "$100",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/99",
+        "erdosledger": "https://erdosledger.com/problems/99"
+      }
+    },
+    {
+      "id": 100,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/100",
+        "erdosledger": "https://erdosledger.com/problems/100"
+      }
+    },
+    {
+      "id": 101,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$100",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/101",
+        "erdosledger": "https://erdosledger.com/problems/101"
+      }
+    },
+    {
+      "id": 104,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$100",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/104",
+        "erdosledger": "https://erdosledger.com/problems/104"
+      }
+    },
+    {
+      "id": 114,
+      "teorth_status": "falsifiable",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": "$250",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/114",
+        "erdosledger": "https://erdosledger.com/problems/114"
+      }
+    },
+    {
+      "id": 117,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/117",
+        "erdosledger": "https://erdosledger.com/problems/117"
+      }
+    },
+    {
+      "id": 124,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/124",
+        "erdosledger": "https://erdosledger.com/problems/124"
+      }
+    },
+    {
+      "id": 129,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/129",
+        "erdosledger": "https://erdosledger.com/problems/129"
+      }
+    },
+    {
+      "id": 132,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$100",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/132",
+        "erdosledger": "https://erdosledger.com/problems/132"
+      }
+    },
+    {
+      "id": 137,
+      "teorth_status": "verifiable",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/137",
+        "erdosledger": "https://erdosledger.com/problems/137"
+      }
+    },
+    {
+      "id": 138,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$500",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/138",
+        "erdosledger": "https://erdosledger.com/problems/138"
+      }
+    },
+    {
+      "id": 145,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/145",
+        "erdosledger": "https://erdosledger.com/problems/145"
+      }
+    },
+    {
+      "id": 148,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/148",
+        "erdosledger": "https://erdosledger.com/problems/148"
+      }
+    },
+    {
+      "id": 156,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/156",
+        "erdosledger": "https://erdosledger.com/problems/156"
+      }
+    },
+    {
+      "id": 172,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/172",
+        "erdosledger": "https://erdosledger.com/problems/172"
+      }
+    },
+    {
+      "id": 173,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/173",
+        "erdosledger": "https://erdosledger.com/problems/173"
+      }
+    },
+    {
+      "id": 174,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/174",
+        "erdosledger": "https://erdosledger.com/problems/174"
+      }
+    },
+    {
+      "id": 176,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/176",
+        "erdosledger": "https://erdosledger.com/problems/176"
+      }
+    },
+    {
+      "id": 181,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/181",
+        "erdosledger": "https://erdosledger.com/problems/181"
+      }
+    },
+    {
+      "id": 184,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/184",
+        "erdosledger": "https://erdosledger.com/problems/184"
+      }
+    },
+    {
+      "id": 197,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/197",
+        "erdosledger": "https://erdosledger.com/problems/197"
+      }
+    },
+    {
+      "id": 213,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/213",
+        "erdosledger": "https://erdosledger.com/problems/213"
+      }
+    },
+    {
+      "id": 252,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/252",
+        "erdosledger": "https://erdosledger.com/problems/252"
+      }
+    },
+    {
+      "id": 254,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/254",
+        "erdosledger": "https://erdosledger.com/problems/254"
+      }
+    },
+    {
+      "id": 260,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/260",
+        "erdosledger": "https://erdosledger.com/problems/260"
+      }
+    },
+    {
+      "id": 267,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/267",
+        "erdosledger": "https://erdosledger.com/problems/267"
+      }
+    },
+    {
+      "id": 269,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/269",
+        "erdosledger": "https://erdosledger.com/problems/269"
+      }
+    },
+    {
+      "id": 272,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/272",
+        "erdosledger": "https://erdosledger.com/problems/272"
+      }
+    },
+    {
+      "id": 274,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/274",
+        "erdosledger": "https://erdosledger.com/problems/274"
+      }
+    },
+    {
+      "id": 278,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/278",
+        "erdosledger": "https://erdosledger.com/problems/278"
+      }
+    },
+    {
+      "id": 279,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/279",
+        "erdosledger": "https://erdosledger.com/problems/279"
+      }
+    },
+    {
+      "id": 289,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/289",
+        "erdosledger": "https://erdosledger.com/problems/289"
+      }
+    },
+    {
+      "id": 306,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/306",
+        "erdosledger": "https://erdosledger.com/problems/306"
+      }
+    },
+    {
+      "id": 311,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/311",
+        "erdosledger": "https://erdosledger.com/problems/311"
+      }
+    },
+    {
+      "id": 323,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/323",
+        "erdosledger": "https://erdosledger.com/problems/323"
+      }
+    },
+    {
+      "id": 324,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/324",
+        "erdosledger": "https://erdosledger.com/problems/324"
+      }
+    },
+    {
+      "id": 326,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/326",
+        "erdosledger": "https://erdosledger.com/problems/326"
+      }
+    },
+    {
+      "id": 327,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/327",
+        "erdosledger": "https://erdosledger.com/problems/327"
+      }
+    },
+    {
+      "id": 335,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/335",
+        "erdosledger": "https://erdosledger.com/problems/335"
+      }
+    },
+    {
+      "id": 336,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/336",
+        "erdosledger": "https://erdosledger.com/problems/336"
+      }
+    },
+    {
+      "id": 341,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/341",
+        "erdosledger": "https://erdosledger.com/problems/341"
+      }
+    },
+    {
+      "id": 345,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/345",
+        "erdosledger": "https://erdosledger.com/problems/345"
+      }
+    },
+    {
+      "id": 348,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/348",
+        "erdosledger": "https://erdosledger.com/problems/348"
+      }
+    },
+    {
+      "id": 349,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/349",
+        "erdosledger": "https://erdosledger.com/problems/349"
+      }
+    },
+    {
+      "id": 352,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/352",
+        "erdosledger": "https://erdosledger.com/problems/352"
+      }
+    },
+    {
+      "id": 354,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/354",
+        "erdosledger": "https://erdosledger.com/problems/354"
+      }
+    },
+    {
+      "id": 361,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/361",
+        "erdosledger": "https://erdosledger.com/problems/361"
+      }
+    },
+    {
+      "id": 364,
+      "teorth_status": "verifiable",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/364",
+        "erdosledger": "https://erdosledger.com/problems/364"
+      }
+    },
+    {
+      "id": 367,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/367",
+        "erdosledger": "https://erdosledger.com/problems/367"
+      }
+    },
+    {
+      "id": 371,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/371",
+        "erdosledger": "https://erdosledger.com/problems/371"
+      }
+    },
+    {
+      "id": 373,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/373",
+        "erdosledger": "https://erdosledger.com/problems/373"
+      }
+    },
+    {
+      "id": 374,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/374",
+        "erdosledger": "https://erdosledger.com/problems/374"
+      }
+    },
+    {
+      "id": 389,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/389",
+        "erdosledger": "https://erdosledger.com/problems/389"
+      }
+    },
+    {
+      "id": 390,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/390",
+        "erdosledger": "https://erdosledger.com/problems/390"
+      }
+    },
+    {
+      "id": 393,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/393",
+        "erdosledger": "https://erdosledger.com/problems/393"
+      }
+    },
+    {
+      "id": 394,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/394",
+        "erdosledger": "https://erdosledger.com/problems/394"
+      }
+    },
+    {
+      "id": 396,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/396",
+        "erdosledger": "https://erdosledger.com/problems/396"
+      }
+    },
+    {
+      "id": 398,
+      "teorth_status": "falsifiable (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/398",
+        "erdosledger": "https://erdosledger.com/problems/398"
+      }
+    },
+    {
+      "id": 415,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/415",
+        "erdosledger": "https://erdosledger.com/problems/415"
+      }
+    },
+    {
+      "id": 416,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/416",
+        "erdosledger": "https://erdosledger.com/problems/416"
+      }
+    },
+    {
+      "id": 424,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/424",
+        "erdosledger": "https://erdosledger.com/problems/424"
+      }
+    },
+    {
+      "id": 431,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/431",
+        "erdosledger": "https://erdosledger.com/problems/431"
+      }
+    },
+    {
+      "id": 450,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/450",
+        "erdosledger": "https://erdosledger.com/problems/450"
+      }
+    },
+    {
+      "id": 455,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/455",
+        "erdosledger": "https://erdosledger.com/problems/455"
+      }
+    },
+    {
+      "id": 456,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/456",
+        "erdosledger": "https://erdosledger.com/problems/456"
+      }
+    },
+    {
+      "id": 462,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/462",
+        "erdosledger": "https://erdosledger.com/problems/462"
+      }
+    },
+    {
+      "id": 474,
+      "teorth_status": "not provable",
+      "ledger_status": "independent",
+      "ledger_group": "settled",
+      "prize": "$100",
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/474",
+        "erdosledger": "https://erdosledger.com/problems/474"
+      }
+    },
+    {
+      "id": 486,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/486",
+        "erdosledger": "https://erdosledger.com/problems/486"
+      }
+    },
+    {
+      "id": 488,
+      "teorth_status": "falsifiable",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/488",
+        "erdosledger": "https://erdosledger.com/problems/488"
+      }
+    },
+    {
+      "id": 489,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/489",
+        "erdosledger": "https://erdosledger.com/problems/489"
+      }
+    },
+    {
+      "id": 501,
+      "teorth_status": "not disprovable",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/501",
+        "erdosledger": "https://erdosledger.com/problems/501"
+      }
+    },
+    {
+      "id": 506,
+      "teorth_status": "decidable",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/506",
+        "erdosledger": "https://erdosledger.com/problems/506"
+      }
+    },
+    {
+      "id": 509,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/509",
+        "erdosledger": "https://erdosledger.com/problems/509"
+      }
+    },
+    {
+      "id": 510,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/510",
+        "erdosledger": "https://erdosledger.com/problems/510"
+      }
+    },
+    {
+      "id": 513,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/513",
+        "erdosledger": "https://erdosledger.com/problems/513"
+      }
+    },
+    {
+      "id": 514,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/514",
+        "erdosledger": "https://erdosledger.com/problems/514"
+      }
+    },
+    {
+      "id": 517,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/517",
+        "erdosledger": "https://erdosledger.com/problems/517"
+      }
+    },
+    {
+      "id": 520,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/520",
+        "erdosledger": "https://erdosledger.com/problems/520"
+      }
+    },
+    {
+      "id": 521,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/521",
+        "erdosledger": "https://erdosledger.com/problems/521"
+      }
+    },
+    {
+      "id": 522,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/522",
+        "erdosledger": "https://erdosledger.com/problems/522"
+      }
+    },
+    {
+      "id": 524,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/524",
+        "erdosledger": "https://erdosledger.com/problems/524"
+      }
+    },
+    {
+      "id": 530,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/530",
+        "erdosledger": "https://erdosledger.com/problems/530"
+      }
+    },
+    {
+      "id": 535,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/535",
+        "erdosledger": "https://erdosledger.com/problems/535"
+      }
+    },
+    {
+      "id": 538,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/538",
+        "erdosledger": "https://erdosledger.com/problems/538"
+      }
+    },
+    {
+      "id": 550,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/550",
+        "erdosledger": "https://erdosledger.com/problems/550"
+      }
+    },
+    {
+      "id": 551,
+      "teorth_status": "decidable",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/551",
+        "erdosledger": "https://erdosledger.com/problems/551"
+      }
+    },
+    {
+      "id": 556,
+      "teorth_status": "decidable",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/556",
+        "erdosledger": "https://erdosledger.com/problems/556"
+      }
+    },
+    {
+      "id": 561,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/561",
+        "erdosledger": "https://erdosledger.com/problems/561"
+      }
+    },
+    {
+      "id": 562,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/562",
+        "erdosledger": "https://erdosledger.com/problems/562"
+      }
+    },
+    {
+      "id": 564,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": "$500",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/564",
+        "erdosledger": "https://erdosledger.com/problems/564"
+      }
+    },
+    {
+      "id": 566,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/566",
+        "erdosledger": "https://erdosledger.com/problems/566"
+      }
+    },
+    {
+      "id": 569,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/569",
+        "erdosledger": "https://erdosledger.com/problems/569"
+      }
+    },
+    {
+      "id": 573,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/573",
+        "erdosledger": "https://erdosledger.com/problems/573"
+      }
+    },
+    {
+      "id": 579,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/579",
+        "erdosledger": "https://erdosledger.com/problems/579"
+      }
+    },
+    {
+      "id": 588,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$100",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/588",
+        "erdosledger": "https://erdosledger.com/problems/588"
+      }
+    },
+    {
+      "id": 592,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": "$1000",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/592",
+        "erdosledger": "https://erdosledger.com/problems/592"
+      }
+    },
+    {
+      "id": 593,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": "$500",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/593",
+        "erdosledger": "https://erdosledger.com/problems/593"
+      }
+    },
+    {
+      "id": 595,
+      "teorth_status": "not disprovable",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$250",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/595",
+        "erdosledger": "https://erdosledger.com/problems/595"
+      }
+    },
+    {
+      "id": 597,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/597",
+        "erdosledger": "https://erdosledger.com/problems/597"
+      }
+    },
+    {
+      "id": 598,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/598",
+        "erdosledger": "https://erdosledger.com/problems/598"
+      }
+    },
+    {
+      "id": 601,
+      "teorth_status": "not provable",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": "$500",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/601",
+        "erdosledger": "https://erdosledger.com/problems/601"
+      }
+    },
+    {
+      "id": 602,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/602",
+        "erdosledger": "https://erdosledger.com/problems/602"
+      }
+    },
+    {
+      "id": 611,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/611",
+        "erdosledger": "https://erdosledger.com/problems/611"
+      }
+    },
+    {
+      "id": 612,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/612",
+        "erdosledger": "https://erdosledger.com/problems/612"
+      }
+    },
+    {
+      "id": 617,
+      "teorth_status": "falsifiable",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/617",
+        "erdosledger": "https://erdosledger.com/problems/617"
+      }
+    },
+    {
+      "id": 620,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/620",
+        "erdosledger": "https://erdosledger.com/problems/620"
+      }
+    },
+    {
+      "id": 624,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/624",
+        "erdosledger": "https://erdosledger.com/problems/624"
+      }
+    },
+    {
+      "id": 638,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/638",
+        "erdosledger": "https://erdosledger.com/problems/638"
+      }
+    },
+    {
+      "id": 640,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/640",
+        "erdosledger": "https://erdosledger.com/problems/640"
+      }
+    },
+    {
+      "id": 642,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/642",
+        "erdosledger": "https://erdosledger.com/problems/642"
+      }
+    },
+    {
+      "id": 643,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/643",
+        "erdosledger": "https://erdosledger.com/problems/643"
+      }
+    },
+    {
+      "id": 653,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/653",
+        "erdosledger": "https://erdosledger.com/problems/653"
+      }
+    },
+    {
+      "id": 655,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/655",
+        "erdosledger": "https://erdosledger.com/problems/655"
+      }
+    },
+    {
+      "id": 662,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/662",
+        "erdosledger": "https://erdosledger.com/problems/662"
+      }
+    },
+    {
+      "id": 670,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/670",
+        "erdosledger": "https://erdosledger.com/problems/670"
+      }
+    },
+    {
+      "id": 671,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": "$250",
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/671",
+        "erdosledger": "https://erdosledger.com/problems/671"
+      }
+    },
+    {
+      "id": 672,
+      "teorth_status": "verifiable",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/672",
+        "erdosledger": "https://erdosledger.com/problems/672"
+      }
+    },
+    {
+      "id": 676,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/676",
+        "erdosledger": "https://erdosledger.com/problems/676"
+      }
+    },
+    {
+      "id": 686,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/686",
+        "erdosledger": "https://erdosledger.com/problems/686"
+      }
+    },
+    {
+      "id": 689,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/689",
+        "erdosledger": "https://erdosledger.com/problems/689"
+      }
+    },
+    {
+      "id": 701,
+      "teorth_status": "falsifiable (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/701",
+        "erdosledger": "https://erdosledger.com/problems/701"
+      }
+    },
+    {
+      "id": 710,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": "₹2000",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/710",
+        "erdosledger": "https://erdosledger.com/problems/710"
+      }
+    },
+    {
+      "id": 713,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": "$500",
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/713",
+        "erdosledger": "https://erdosledger.com/problems/713"
+      }
+    },
+    {
+      "id": 725,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/725",
+        "erdosledger": "https://erdosledger.com/problems/725"
+      }
+    },
+    {
+      "id": 727,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/727",
+        "erdosledger": "https://erdosledger.com/problems/727"
+      }
+    },
+    {
+      "id": 736,
+      "teorth_status": "not provable",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/736",
+        "erdosledger": "https://erdosledger.com/problems/736"
+      }
+    },
+    {
+      "id": 738,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/738",
+        "erdosledger": "https://erdosledger.com/problems/738"
+      }
+    },
+    {
+      "id": 739,
+      "teorth_status": "not provable",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/739",
+        "erdosledger": "https://erdosledger.com/problems/739"
+      }
+    },
+    {
+      "id": 740,
+      "teorth_status": "not provable (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/740",
+        "erdosledger": "https://erdosledger.com/problems/740"
+      }
+    },
+    {
+      "id": 742,
+      "teorth_status": "decidable (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/742",
+        "erdosledger": "https://erdosledger.com/problems/742"
+      }
+    },
+    {
+      "id": 757,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/757",
+        "erdosledger": "https://erdosledger.com/problems/757"
+      }
+    },
+    {
+      "id": 768,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/768",
+        "erdosledger": "https://erdosledger.com/problems/768"
+      }
+    },
+    {
+      "id": 774,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/774",
+        "erdosledger": "https://erdosledger.com/problems/774"
+      }
+    },
+    {
+      "id": 776,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/776",
+        "erdosledger": "https://erdosledger.com/problems/776"
+      }
+    },
+    {
+      "id": 782,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/782",
+        "erdosledger": "https://erdosledger.com/problems/782"
+      }
+    },
+    {
+      "id": 786,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/786",
+        "erdosledger": "https://erdosledger.com/problems/786"
+      }
+    },
+    {
+      "id": 788,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/788",
+        "erdosledger": "https://erdosledger.com/problems/788"
+      }
+    },
+    {
+      "id": 790,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/790",
+        "erdosledger": "https://erdosledger.com/problems/790"
+      }
+    },
+    {
+      "id": 796,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/796",
+        "erdosledger": "https://erdosledger.com/problems/796"
+      }
+    },
+    {
+      "id": 802,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/802",
+        "erdosledger": "https://erdosledger.com/problems/802"
+      }
+    },
+    {
+      "id": 809,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/809",
+        "erdosledger": "https://erdosledger.com/problems/809"
+      }
+    },
+    {
+      "id": 819,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/819",
+        "erdosledger": "https://erdosledger.com/problems/819"
+      }
+    },
+    {
+      "id": 821,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/821",
+        "erdosledger": "https://erdosledger.com/problems/821"
+      }
+    },
+    {
+      "id": 824,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/824",
+        "erdosledger": "https://erdosledger.com/problems/824"
+      }
+    },
+    {
+      "id": 836,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/836",
+        "erdosledger": "https://erdosledger.com/problems/836"
+      }
+    },
+    {
+      "id": 838,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/838",
+        "erdosledger": "https://erdosledger.com/problems/838"
+      }
+    },
+    {
+      "id": 840,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/840",
+        "erdosledger": "https://erdosledger.com/problems/840"
+      }
+    },
+    {
+      "id": 848,
+      "teorth_status": "decidable",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/848",
+        "erdosledger": "https://erdosledger.com/problems/848"
+      }
+    },
+    {
+      "id": 856,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/856",
+        "erdosledger": "https://erdosledger.com/problems/856"
+      }
+    },
+    {
+      "id": 859,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/859",
+        "erdosledger": "https://erdosledger.com/problems/859"
+      }
+    },
+    {
+      "id": 870,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/870",
+        "erdosledger": "https://erdosledger.com/problems/870"
+      }
+    },
+    {
+      "id": 873,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/873",
+        "erdosledger": "https://erdosledger.com/problems/873"
+      }
+    },
+    {
+      "id": 875,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/875",
+        "erdosledger": "https://erdosledger.com/problems/875"
+      }
+    },
+    {
+      "id": 876,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/876",
+        "erdosledger": "https://erdosledger.com/problems/876"
+      }
+    },
+    {
+      "id": 881,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/881",
+        "erdosledger": "https://erdosledger.com/problems/881"
+      }
+    },
+    {
+      "id": 883,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/883",
+        "erdosledger": "https://erdosledger.com/problems/883"
+      }
+    },
+    {
+      "id": 885,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/885",
+        "erdosledger": "https://erdosledger.com/problems/885"
+      }
+    },
+    {
+      "id": 886,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/886",
+        "erdosledger": "https://erdosledger.com/problems/886"
+      }
+    },
+    {
+      "id": 887,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/887",
+        "erdosledger": "https://erdosledger.com/problems/887"
+      }
+    },
+    {
+      "id": 906,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/906",
+        "erdosledger": "https://erdosledger.com/problems/906"
+      }
+    },
+    {
+      "id": 911,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/911",
+        "erdosledger": "https://erdosledger.com/problems/911"
+      }
+    },
+    {
+      "id": 918,
+      "teorth_status": "not disprovable",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/918",
+        "erdosledger": "https://erdosledger.com/problems/918"
+      }
+    },
+    {
+      "id": 919,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/919",
+        "erdosledger": "https://erdosledger.com/problems/919"
+      }
+    },
+    {
+      "id": 928,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/928",
+        "erdosledger": "https://erdosledger.com/problems/928"
+      }
+    },
+    {
+      "id": 931,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/931",
+        "erdosledger": "https://erdosledger.com/problems/931"
+      }
+    },
+    {
+      "id": 935,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/935",
+        "erdosledger": "https://erdosledger.com/problems/935"
+      }
+    },
+    {
+      "id": 936,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/936",
+        "erdosledger": "https://erdosledger.com/problems/936"
+      }
+    },
+    {
+      "id": 943,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/943",
+        "erdosledger": "https://erdosledger.com/problems/943"
+      }
+    },
+    {
+      "id": 944,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/944",
+        "erdosledger": "https://erdosledger.com/problems/944"
+      }
+    },
+    {
+      "id": 949,
+      "teorth_status": "open",
+      "ledger_status": "independent",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/949",
+        "erdosledger": "https://erdosledger.com/problems/949"
+      }
+    },
+    {
+      "id": 952,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/952",
+        "erdosledger": "https://erdosledger.com/problems/952"
+      }
+    },
+    {
+      "id": 956,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/956",
+        "erdosledger": "https://erdosledger.com/problems/956"
+      }
+    },
+    {
+      "id": 968,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/968",
+        "erdosledger": "https://erdosledger.com/problems/968"
+      }
+    },
+    {
+      "id": 971,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/971",
+        "erdosledger": "https://erdosledger.com/problems/971"
+      }
+    },
+    {
+      "id": 973,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/973",
+        "erdosledger": "https://erdosledger.com/problems/973"
+      }
+    },
+    {
+      "id": 978,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/978",
+        "erdosledger": "https://erdosledger.com/problems/978"
+      }
+    },
+    {
+      "id": 993,
+      "teorth_status": "falsifiable",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/993",
+        "erdosledger": "https://erdosledger.com/problems/993"
+      }
+    },
+    {
+      "id": 995,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/995",
+        "erdosledger": "https://erdosledger.com/problems/995"
+      }
+    },
+    {
+      "id": 996,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/996",
+        "erdosledger": "https://erdosledger.com/problems/996"
+      }
+    },
+    {
+      "id": 1002,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1002",
+        "erdosledger": "https://erdosledger.com/problems/1002"
+      }
+    },
+    {
+      "id": 1016,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1016",
+        "erdosledger": "https://erdosledger.com/problems/1016"
+      }
+    },
+    {
+      "id": 1017,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1017",
+        "erdosledger": "https://erdosledger.com/problems/1017"
+      }
+    },
+    {
+      "id": 1020,
+      "teorth_status": "falsifiable",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1020",
+        "erdosledger": "https://erdosledger.com/problems/1020"
+      }
+    },
+    {
+      "id": 1032,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1032",
+        "erdosledger": "https://erdosledger.com/problems/1032"
+      }
+    },
+    {
+      "id": 1033,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1033",
+        "erdosledger": "https://erdosledger.com/problems/1033"
+      }
+    },
+    {
+      "id": 1035,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1035",
+        "erdosledger": "https://erdosledger.com/problems/1035"
+      }
+    },
+    {
+      "id": 1038,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1038",
+        "erdosledger": "https://erdosledger.com/problems/1038"
+      }
+    },
+    {
+      "id": 1039,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1039",
+        "erdosledger": "https://erdosledger.com/problems/1039"
+      }
+    },
+    {
+      "id": 1040,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1040",
+        "erdosledger": "https://erdosledger.com/problems/1040"
+      }
+    },
+    {
+      "id": 1041,
+      "teorth_status": "falsifiable (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1041",
+        "erdosledger": "https://erdosledger.com/problems/1041"
+      }
+    },
+    {
+      "id": 1054,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1054",
+        "erdosledger": "https://erdosledger.com/problems/1054"
+      }
+    },
+    {
+      "id": 1057,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1057",
+        "erdosledger": "https://erdosledger.com/problems/1057"
+      }
+    },
+    {
+      "id": 1059,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1059",
+        "erdosledger": "https://erdosledger.com/problems/1059"
+      }
+    },
+    {
+      "id": 1062,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1062",
+        "erdosledger": "https://erdosledger.com/problems/1062"
+      }
+    },
+    {
+      "id": 1068,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1068",
+        "erdosledger": "https://erdosledger.com/problems/1068"
+      }
+    },
+    {
+      "id": 1070,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1070",
+        "erdosledger": "https://erdosledger.com/problems/1070"
+      }
+    },
+    {
+      "id": 1075,
+      "teorth_status": "open",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1075",
+        "erdosledger": "https://erdosledger.com/problems/1075"
+      }
+    },
+    {
+      "id": 1083,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1083",
+        "erdosledger": "https://erdosledger.com/problems/1083"
+      }
+    },
+    {
+      "id": 1087,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1087",
+        "erdosledger": "https://erdosledger.com/problems/1087"
+      }
+    },
+    {
+      "id": 1101,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1101",
+        "erdosledger": "https://erdosledger.com/problems/1101"
+      }
+    },
+    {
+      "id": 1110,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1110",
+        "erdosledger": "https://erdosledger.com/problems/1110"
+      }
+    },
+    {
+      "id": 1111,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1111",
+        "erdosledger": "https://erdosledger.com/problems/1111"
+      }
+    },
+    {
+      "id": 1112,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1112",
+        "erdosledger": "https://erdosledger.com/problems/1112"
+      }
+    },
+    {
+      "id": 1117,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1117",
+        "erdosledger": "https://erdosledger.com/problems/1117"
+      }
+    },
+    {
+      "id": 1122,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1122",
+        "erdosledger": "https://erdosledger.com/problems/1122"
+      }
+    },
+    {
+      "id": 1131,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1131",
+        "erdosledger": "https://erdosledger.com/problems/1131"
+      }
+    },
+    {
+      "id": 1132,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1132",
+        "erdosledger": "https://erdosledger.com/problems/1132"
+      }
+    },
+    {
+      "id": 1133,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1133",
+        "erdosledger": "https://erdosledger.com/problems/1133"
+      }
+    },
+    {
+      "id": 1139,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1139",
+        "erdosledger": "https://erdosledger.com/problems/1139"
+      }
+    },
+    {
+      "id": 1143,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1143",
+        "erdosledger": "https://erdosledger.com/problems/1143"
+      }
+    },
+    {
+      "id": 1144,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1144",
+        "erdosledger": "https://erdosledger.com/problems/1144"
+      }
+    },
+    {
+      "id": 1145,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1145",
+        "erdosledger": "https://erdosledger.com/problems/1145"
+      }
+    },
+    {
+      "id": 1150,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1150",
+        "erdosledger": "https://erdosledger.com/problems/1150"
+      }
+    },
+    {
+      "id": 1151,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1151",
+        "erdosledger": "https://erdosledger.com/problems/1151"
+      }
+    },
+    {
+      "id": 1152,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1152",
+        "erdosledger": "https://erdosledger.com/problems/1152"
+      }
+    },
+    {
+      "id": 1154,
+      "teorth_status": "not disprovable",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1154",
+        "erdosledger": "https://erdosledger.com/problems/1154"
+      }
+    },
+    {
+      "id": 1155,
+      "teorth_status": "open",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1155",
+        "erdosledger": "https://erdosledger.com/problems/1155"
+      }
+    },
+    {
+      "id": 1156,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1156",
+        "erdosledger": "https://erdosledger.com/problems/1156"
+      }
+    },
+    {
+      "id": 1160,
+      "teorth_status": "falsifiable",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1160",
+        "erdosledger": "https://erdosledger.com/problems/1160"
+      }
+    },
+    {
+      "id": 1162,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1162",
+        "erdosledger": "https://erdosledger.com/problems/1162"
+      }
+    },
+    {
+      "id": 1163,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1163",
+        "erdosledger": "https://erdosledger.com/problems/1163"
+      }
+    },
+    {
+      "id": 1167,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1167",
+        "erdosledger": "https://erdosledger.com/problems/1167"
+      }
+    },
+    {
+      "id": 1170,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "no",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1170",
+        "erdosledger": "https://erdosledger.com/problems/1170"
+      }
+    },
+    {
+      "id": 1171,
+      "teorth_status": "not disprovable",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1171",
+        "erdosledger": "https://erdosledger.com/problems/1171"
+      }
+    },
+    {
+      "id": 1173,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "disproved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1173",
+        "erdosledger": "https://erdosledger.com/problems/1173"
+      }
+    },
+    {
+      "id": 1176,
+      "teorth_status": "not disprovable (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1176",
+        "erdosledger": "https://erdosledger.com/problems/1176"
+      }
+    },
+    {
+      "id": 1177,
+      "teorth_status": "open",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1177",
+        "erdosledger": "https://erdosledger.com/problems/1177"
+      }
+    },
+    {
+      "id": 1182,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "solved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1182",
+        "erdosledger": "https://erdosledger.com/problems/1182"
+      }
+    },
+    {
+      "id": 1188,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1188",
+        "erdosledger": "https://erdosledger.com/problems/1188"
+      }
+    },
+    {
+      "id": 1199,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "proved",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1199",
+        "erdosledger": "https://erdosledger.com/problems/1199"
+      }
+    },
+    {
+      "id": 1212,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1212",
+        "erdosledger": "https://erdosledger.com/problems/1212"
+      }
+    },
+    {
+      "id": 1220,
+      "teorth_status": "open (Lean)",
+      "ledger_status": "independent",
+      "ledger_group": "settled",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1220",
+        "erdosledger": "https://erdosledger.com/problems/1220"
+      }
+    },
+    {
+      "id": 1221,
+      "teorth_status": "open",
+      "ledger_status": "claimed",
+      "ledger_group": "claimed",
+      "prize": null,
+      "formalized_in_teorth": "yes",
+      "urls": {
+        "erdosproblems": "https://www.erdosproblems.com/1221",
+        "erdosledger": "https://erdosledger.com/problems/1221"
+      }
+    }
+  ]
+}

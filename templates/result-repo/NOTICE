@@ -1,0 +1,17 @@
+NOTICE — Upstream Attributions & Vendored Code
+
+Record every Apache-2.0 (or other permissively licensed) upstream file imported,
+quoted, or vendored into this repository:
+
+1. Formal Conjectures (`google-deepmind/formal-conjectures`)
+   - URL: https://github.com/google-deepmind/formal-conjectures
+   - License: Apache-2.0
+   - Pinned Commit SHA: <COMMIT_SHA>
+   - Files referenced / bridged: FormalConjectures/ErdosProblems/<N>.lean
+
+2. Optional Vendored Forcing / Set-Theory Toolkits (delete if unused)
+   - Repository: <e.g., https://github.com/openai/math or https://github.com/jrusakie/erdos-1167>
+   - License: Apache-2.0
+   - Pinned Commit SHA: <COMMIT_SHA>
+   - Files copied / adapted: <list exact paths>
+   - Modifications made: <concise summary of edits, or "unmodified">

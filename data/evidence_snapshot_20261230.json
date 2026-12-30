@@ -1,0 +1,1409 @@
+{
+ "schema": 1,
+ "snapshot_date": "2026-12-30",
+ "purpose": "Dated inputs for every census number cited in README.md and docs/01-reverse-engineering-solutions.md.",
+ "privacy": "Scoreboard account names are not stored. Accounts appear only as aggregate counts.",
+ "win_definition": "A winning row is a scoreboard row with claim SOLVED and verdict VERIFIED, absent from the non-originality table, dated on the earliest such date for its problem. The scoreboard stores dates without times, so rows sharing the earliest date tie.",
+ "sources": [
+  {
+   "id": "ledger",
+   "url": "https://erdosledger.com/api/problems",
+   "retrieved": "2026-12-30",
+   "as_of": "2026-12-26",
+   "release": "9bb162059bdbf36ddfdc4f097f2b4684fc78dcbc",
+   "response_sha256": "30260fc9fadc7ea9986d5a13e68f0a9f68f97a21f27ebae9d73e205d35f9bfd5"
+  },
+  {
+   "id": "ledger-open",
+   "url": "https://erdosledger.com/api/open",
+   "retrieved": "2026-12-30",
+   "as_of": "2026-12-26",
+   "release": "9bb162059bdbf36ddfdc4f097f2b4684fc78dcbc",
+   "response_sha256": "744cdcae2326fa16444fd112cce1533e7ef226e6cbf0ba65f8712e8c47ff66c2"
+  },
+  {
+   "id": "mining",
+   "url": "https://mathmining.xyz/",
+   "retrieved": "2026-12-30",
+   "data_through": "2026-12-29",
+   "response_sha256": "bf11cc0011babe747eb99e65b0d965e9f5b00704fd9d24a4d86d6ef69d301fad"
+  },
+  {
+   "id": "daily",
+   "url": "https://erdosproblemaday.com/submission/<review>",
+   "retrieved": "2026-12-30",
+   "pages_read": 37
+  },
+  {
+   "id": "epoch",
+   "url": "https://github.com/epoch-research/LeanOpenProblems-results",
+   "retrieved": "2026-12-30",
+   "file": "README.md",
+   "response_sha256": "dd0ed03f67b69c473794ce86b2ed92f63b7a70273c1c6a7eca4ddd110b7113fd"
+  },
+  {
+   "id": "palomar",
+   "url": "https://data.palomar-registry.org/api/v1/results",
+   "retrieved": "2026-12-30",
+   "revision": 4680
+  },
+  {
+   "id": "repos",
+   "url": "https://api.github.com/repos/<owner>/<repo>/commits",
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "ledger": {
+  "total": 1221,
+  "status_counts": {
+   "claimed": 84,
+   "disproved": 189,
+   "independent": 6,
+   "open": 352,
+   "partial": 39,
+   "proved": 420,
+   "solved": 131
+  },
+  "open_plus_partial": 391,
+  "set_theory_tag_total": 39,
+  "set_theory_open_or_partial": [
+   70,
+   111,
+   596,
+   1168,
+   1169,
+   1172,
+   1174,
+   1175,
+   1218
+  ],
+  "set_theory_open_or_partial_without_tracker_submission": [
+   1169,
+   1174
+  ],
+  "note": "Problem 62 is open and tagged Graph theory on the ledger; the catalogue page for set theory and infinitary Ramsey theory groups it with these nine."
+ },
+ "scoreboard": {
+  "first_date": "2026-10-11",
+  "last_date": "2026-12-29",
+  "rows": 3102,
+  "accounts": 239,
+  "problems": 882,
+  "claims": {
+   "COMPUTATION": 1,
+   "EXPOSITION": 11,
+   "PARTIAL": 2871,
+   "QUESTION": 16,
+   "SOLVED": 200,
+   "UNRESOLVED": 3
+  },
+  "solved_verdicts": {
+   "EXPOSITION": 24,
+   "PARTIAL": 41,
+   "REFUTED": 1,
+   "UNVERIFIED": 8,
+   "VERIFIED": 126
+  },
+  "verified_full": 126,
+  "nonoriginal_notes": 328,
+  "verified_full_demoted": 82,
+  "verified_full_late": 7,
+  "winning_rows": 37,
+  "winning_problems": 36,
+  "earliest_date_ties": [
+   {
+    "problem": 1167,
+    "date": "2026-12-24",
+    "reviews": [
+     "nfx4hg",
+     "ww4yez"
+    ]
+   }
+  ],
+  "winning_row_list": [
+   {
+    "date": "2026-11-01",
+    "problem": 1188,
+    "review": "8gfcew"
+   },
+   {
+    "date": "2026-11-15",
+    "problem": 117,
+    "review": "j4xd8g"
+   },
+   {
+    "date": "2026-11-16",
+    "problem": 1139,
+    "review": "w43wt4"
+   },
+   {
+    "date": "2026-11-25",
+    "problem": 535,
+    "review": "3a53zq"
+   },
+   {
+    "date": "2026-11-27",
+    "problem": 111,
+    "review": "34kejm"
+   },
+   {
+    "date": "2026-12-01",
+    "problem": 725,
+    "review": "42j253"
+   },
+   {
+    "date": "2026-12-04",
+    "problem": 1054,
+    "review": "4tmjua"
+   },
+   {
+    "date": "2026-12-05",
+    "problem": 1173,
+    "review": "bax3ge"
+   },
+   {
+    "date": "2026-12-12",
+    "problem": 708,
+    "review": "yydptb"
+   },
+   {
+    "date": "2026-12-12",
+    "problem": 935,
+    "review": "8ryykf"
+   },
+   {
+    "date": "2026-12-13",
+    "problem": 670,
+    "review": "v56nzw"
+   },
+   {
+    "date": "2026-12-13",
+    "problem": 887,
+    "review": "fcngya"
+   },
+   {
+    "date": "2026-12-14",
+    "problem": 595,
+    "review": "2y42b7"
+   },
+   {
+    "date": "2026-12-15",
+    "problem": 592,
+    "review": "apgehz"
+   },
+   {
+    "date": "2026-12-15",
+    "problem": 1033,
+    "review": "cwvdye"
+   },
+   {
+    "date": "2026-12-16",
+    "problem": 398,
+    "review": "6bvhda"
+   },
+   {
+    "date": "2026-12-16",
+    "problem": 509,
+    "review": "ffvz79"
+   },
+   {
+    "date": "2026-12-17",
+    "problem": 813,
+    "review": "228abt"
+   },
+   {
+    "date": "2026-12-18",
+    "problem": 690,
+    "review": "pt3gyd"
+   },
+   {
+    "date": "2026-12-18",
+    "problem": 1170,
+    "review": "czza6n"
+   },
+   {
+    "date": "2026-12-19",
+    "problem": 573,
+    "review": "ruy5bd"
+   },
+   {
+    "date": "2026-12-20",
+    "problem": 918,
+    "review": "w7bjbd"
+   },
+   {
+    "date": "2026-12-20",
+    "problem": 919,
+    "review": "jhvjxb"
+   },
+   {
+    "date": "2026-12-21",
+    "problem": 691,
+    "review": "p4cp87"
+   },
+   {
+    "date": "2026-12-21",
+    "problem": 773,
+    "review": "hezj6x"
+   },
+   {
+    "date": "2026-12-21",
+    "problem": 910,
+    "review": "wndbpu"
+   },
+   {
+    "date": "2026-12-22",
+    "problem": 739,
+    "review": "96a4h8"
+   },
+   {
+    "date": "2026-12-22",
+    "problem": 1020,
+    "review": "cfk54v"
+   },
+   {
+    "date": "2026-12-22",
+    "problem": 1176,
+    "review": "5xek6z"
+   },
+   {
+    "date": "2026-12-23",
+    "problem": 361,
+    "review": "br8uwv"
+   },
+   {
+    "date": "2026-12-24",
+    "problem": 1086,
+    "review": "0lw120"
+   },
+   {
+    "date": "2026-12-24",
+    "problem": 1167,
+    "review": "nfx4hg"
+   },
+   {
+    "date": "2026-12-24",
+    "problem": 1167,
+    "review": "ww4yez"
+   },
+   {
+    "date": "2026-12-26",
+    "problem": 338,
+    "review": "uwj4d7"
+   },
+   {
+    "date": "2026-12-26",
+    "problem": 598,
+    "review": "pbs8rg"
+   },
+   {
+    "date": "2026-12-27",
+    "problem": 99,
+    "review": "xqwbzg"
+   },
+   {
+    "date": "2026-12-27",
+    "problem": 100,
+    "review": "fr2wze"
+   }
+  ],
+  "late_row_list": [
+   {
+    "date": "2026-12-18",
+    "problem": 509,
+    "review": "vxwaft",
+    "first_date": "2026-12-16"
+   },
+   {
+    "date": "2026-12-16",
+    "problem": 592,
+    "review": "9ck28b",
+    "first_date": "2026-12-15"
+   },
+   {
+    "date": "2026-12-16",
+    "problem": 592,
+    "review": "cw45q8",
+    "first_date": "2026-12-15"
+   },
+   {
+    "date": "2026-12-13",
+    "problem": 708,
+    "review": "ey5ceb",
+    "first_date": "2026-12-12"
+   },
+   {
+    "date": "2026-12-19",
+    "problem": 708,
+    "review": "fahacw",
+    "first_date": "2026-12-12"
+   },
+   {
+    "date": "2026-12-24",
+    "problem": 1176,
+    "review": "dxqnfr",
+    "first_date": "2026-12-22"
+   },
+   {
+    "date": "2026-12-25",
+    "problem": 1176,
+    "review": "saez4s",
+    "first_date": "2026-12-22"
+   }
+  ],
+  "prize_usd_on_winning_problems": {
+   "99": 100,
+   "592": 1000,
+   "595": 250,
+   "708": 100
+  },
+  "volume": {
+   "winning_accounts": 30,
+   "median_submissions_of_winning_account": 1.0,
+   "winning_accounts_with_at_most_5_submissions": 24,
+   "top10_accounts_rows": 1727,
+   "top10_accounts_winning_rows": 5,
+   "top10_accounts_without_win": 8,
+   "winning_problems_with_zero_earlier_submissions": 27,
+   "median_submissions_on_winning_problem": 2.0,
+   "largest_single_account_demoted_verified_full": {
+    "rows": 57,
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-28"
+   }
+  },
+  "topic_table_problem_count": 1221,
+  "topics_with_wins": [
+   {
+    "tag": "topology",
+    "wins": 1,
+    "tagged_problems": 2,
+    "attempted_problems": 2,
+    "wins_per_tagged_pct": 50.0,
+    "wins_per_attempted_pct": 50.0
+   },
+   {
+    "tag": "squares",
+    "wins": 1,
+    "tagged_problems": 4,
+    "attempted_problems": 3,
+    "wins_per_tagged_pct": 25.0,
+    "wins_per_attempted_pct": 33.3
+   },
+   {
+    "tag": "set theory",
+    "wins": 8,
+    "tagged_problems": 38,
+    "attempted_problems": 27,
+    "wins_per_tagged_pct": 21.1,
+    "wins_per_attempted_pct": 29.6
+   },
+   {
+    "tag": "group theory",
+    "wins": 1,
+    "tagged_problems": 8,
+    "attempted_problems": 5,
+    "wins_per_tagged_pct": 12.5,
+    "wins_per_attempted_pct": 20.0
+   },
+   {
+    "tag": "distances",
+    "wins": 4,
+    "tagged_problems": 55,
+    "attempted_problems": 37,
+    "wins_per_tagged_pct": 7.3,
+    "wins_per_attempted_pct": 10.8
+   },
+   {
+    "tag": "chromatic number",
+    "wins": 4,
+    "tagged_problems": 61,
+    "attempted_problems": 44,
+    "wins_per_tagged_pct": 6.6,
+    "wins_per_attempted_pct": 9.1
+   },
+   {
+    "tag": "powerful",
+    "wins": 1,
+    "tagged_problems": 16,
+    "attempted_problems": 16,
+    "wins_per_tagged_pct": 6.2,
+    "wins_per_attempted_pct": 6.2
+   },
+   {
+    "tag": "divisors",
+    "wins": 2,
+    "tagged_problems": 33,
+    "attempted_problems": 26,
+    "wins_per_tagged_pct": 6.1,
+    "wins_per_attempted_pct": 7.7
+   },
+   {
+    "tag": "factorials",
+    "wins": 1,
+    "tagged_problems": 21,
+    "attempted_problems": 15,
+    "wins_per_tagged_pct": 4.8,
+    "wins_per_attempted_pct": 6.7
+   },
+   {
+    "tag": "covering systems",
+    "wins": 1,
+    "tagged_problems": 22,
+    "attempted_problems": 15,
+    "wins_per_tagged_pct": 4.5,
+    "wins_per_attempted_pct": 6.7
+   },
+   {
+    "tag": "combinatorics",
+    "wins": 2,
+    "tagged_problems": 47,
+    "attempted_problems": 35,
+    "wins_per_tagged_pct": 4.3,
+    "wins_per_attempted_pct": 5.7
+   },
+   {
+    "tag": "turan number",
+    "wins": 1,
+    "tagged_problems": 23,
+    "attempted_problems": 16,
+    "wins_per_tagged_pct": 4.3,
+    "wins_per_attempted_pct": 6.2
+   },
+   {
+    "tag": "ramsey theory",
+    "wins": 5,
+    "tagged_problems": 122,
+    "attempted_problems": 84,
+    "wins_per_tagged_pct": 4.1,
+    "wins_per_attempted_pct": 6.0
+   },
+   {
+    "tag": "polynomials",
+    "wins": 1,
+    "tagged_problems": 26,
+    "attempted_problems": 18,
+    "wins_per_tagged_pct": 3.8,
+    "wins_per_attempted_pct": 5.6
+   },
+   {
+    "tag": "geometry",
+    "wins": 4,
+    "tagged_problems": 108,
+    "attempted_problems": 64,
+    "wins_per_tagged_pct": 3.7,
+    "wins_per_attempted_pct": 6.2
+   },
+   {
+    "tag": "additive basis",
+    "wins": 1,
+    "tagged_problems": 31,
+    "attempted_problems": 15,
+    "wins_per_tagged_pct": 3.2,
+    "wins_per_attempted_pct": 6.7
+   },
+   {
+    "tag": "graph theory",
+    "wins": 9,
+    "tagged_problems": 277,
+    "attempted_problems": 218,
+    "wins_per_tagged_pct": 3.2,
+    "wins_per_attempted_pct": 4.1
+   },
+   {
+    "tag": "hypergraphs",
+    "wins": 1,
+    "tagged_problems": 32,
+    "attempted_problems": 26,
+    "wins_per_tagged_pct": 3.1,
+    "wins_per_attempted_pct": 3.8
+   },
+   {
+    "tag": "sidon sets",
+    "wins": 1,
+    "tagged_problems": 34,
+    "attempted_problems": 27,
+    "wins_per_tagged_pct": 2.9,
+    "wins_per_attempted_pct": 3.7
+   },
+   {
+    "tag": "number theory",
+    "wins": 13,
+    "tagged_problems": 576,
+    "attempted_problems": 429,
+    "wins_per_tagged_pct": 2.3,
+    "wins_per_attempted_pct": 3.0
+   },
+   {
+    "tag": "primes",
+    "wins": 1,
+    "tagged_problems": 62,
+    "attempted_problems": 51,
+    "wins_per_tagged_pct": 1.6,
+    "wins_per_attempted_pct": 2.0
+   },
+   {
+    "tag": "analysis",
+    "wins": 1,
+    "tagged_problems": 81,
+    "attempted_problems": 51,
+    "wins_per_tagged_pct": 1.2,
+    "wins_per_attempted_pct": 2.0
+   }
+  ],
+  "rule_notice": {
+   "id": "reval-esm-30",
+   "effective": "2026-12-27T00:38:00Z"
+  }
+ },
+ "classified_sample": {
+  "snapshot_date": "2026-12-27",
+  "rows": 33,
+  "problems": 32,
+  "pattern_legend": {
+   "A": "upstream-library derivation or literature bridge",
+   "B": "set theory and independence",
+   "C": "answer-slot characterization",
+   "D": "explicit construction or disproof",
+   "E": "elementary or analytic proof",
+   "f": "formalization-scope lever (secondary only)"
+  },
+  "lean_legend": {
+   "with": "Lean 4 artifact accompanied the winning submission",
+   "later": "Lean 4 artifact supplied after the winning verdict",
+   "none": "no Lean artifact from the submitter on the review page"
+  },
+  "entries": [
+   {
+    "problem": 1188,
+    "date": "2026-11-01",
+    "reviews": [
+     "8gfcew"
+    ],
+    "pattern": "E",
+    "secondary": [],
+    "declared_families": [
+     "anthropic"
+    ],
+    "stack_class": "Claude only",
+    "lean": "none",
+    "artifact": "Zenodo record 23427851"
+   },
+   {
+    "problem": 117,
+    "date": "2026-11-15",
+    "reviews": [
+     "j4xd8g"
+    ],
+    "pattern": "E",
+    "secondary": [],
+    "declared_families": [],
+    "stack_class": "No AI declared",
+    "lean": "none",
+    "artifact": "arXiv:2611.15068"
+   },
+   {
+    "problem": 1139,
+    "date": "2026-11-16",
+    "reviews": [
+     "w43wt4"
+    ],
+    "pattern": "E",
+    "secondary": [],
+    "declared_families": [
+     "anthropic",
+     "openai"
+    ],
+    "stack_class": "OpenAI + Claude",
+    "lean": "with",
+    "artifact": "loganeberwein/open-problems"
+   },
+   {
+    "problem": 535,
+    "date": "2026-11-25",
+    "reviews": [
+     "3a53zq"
+    ],
+    "pattern": "A",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": "LynnAnalytics/math"
+   },
+   {
+    "problem": 111,
+    "date": "2026-11-27",
+    "reviews": [
+     "34kejm"
+    ],
+    "pattern": "B",
+    "secondary": [
+     "f"
+    ],
+    "declared_families": [
+     "anthropic"
+    ],
+    "stack_class": "Claude only",
+    "lean": "with",
+    "artifact": "chris01-dev/erdos-111-conjecture"
+   },
+   {
+    "problem": 725,
+    "date": "2026-12-01",
+    "reviews": [
+     "42j253"
+    ],
+    "pattern": "A",
+    "secondary": [],
+    "declared_families": [
+     "other"
+    ],
+    "stack_class": "Devin",
+    "lean": "with",
+    "artifact": "MrMineev/erdos725"
+   },
+   {
+    "problem": 1054,
+    "date": "2026-12-04",
+    "reviews": [
+     "4tmjua"
+    ],
+    "pattern": "E",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": "antoshashakov/Principia-Math-Solutions"
+   },
+   {
+    "problem": 1173,
+    "date": "2026-12-05",
+    "reviews": [
+     "bax3ge"
+    ],
+    "pattern": "B",
+    "secondary": [],
+    "declared_families": [
+     "undisclosed"
+    ],
+    "stack_class": "Undisclosed internal system",
+    "lean": "with",
+    "artifact": "divij-mot/erdos1173"
+   },
+   {
+    "problem": 708,
+    "date": "2026-12-12",
+    "reviews": [
+     "yydptb"
+    ],
+    "pattern": "E",
+    "secondary": [],
+    "declared_families": [
+     "google",
+     "anthropic",
+     "openai"
+    ],
+    "stack_class": "OpenAI + Claude + Gemini",
+    "lean": "with",
+    "artifact": "mfflanag1/erdos-708"
+   },
+   {
+    "problem": 935,
+    "date": "2026-12-12",
+    "reviews": [
+     "8ryykf"
+    ],
+    "pattern": "A",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": "steven-khimba/open-math-agents"
+   },
+   {
+    "problem": 670,
+    "date": "2026-12-13",
+    "reviews": [
+     "v56nzw"
+    ],
+    "pattern": "D",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": "jjtripodo-lgtm/erdos-670-r5"
+   },
+   {
+    "problem": 887,
+    "date": "2026-12-13",
+    "reviews": [
+     "fcngya"
+    ],
+    "pattern": "A",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": null
+   },
+   {
+    "problem": 595,
+    "date": "2026-12-14",
+    "reviews": [
+     "2y42b7"
+    ],
+    "pattern": "B",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": "Toktatop/erdos-595"
+   },
+   {
+    "problem": 592,
+    "date": "2026-12-15",
+    "reviews": [
+     "apgehz"
+    ],
+    "pattern": "C",
+    "secondary": [
+     "B"
+    ],
+    "declared_families": [
+     "openai",
+     "google"
+    ],
+    "stack_class": "OpenAI + Gemini",
+    "lean": "with",
+    "artifact": "JoaFoschiatti/erdos-592-lean"
+   },
+   {
+    "problem": 1033,
+    "date": "2026-12-15",
+    "reviews": [
+     "cwvdye"
+    ],
+    "pattern": "D",
+    "secondary": [],
+    "declared_families": [
+     "openai",
+     "google"
+    ],
+    "stack_class": "OpenAI + Gemini",
+    "lean": "with",
+    "artifact": "stephenwhite-research/math"
+   },
+   {
+    "problem": 398,
+    "date": "2026-12-16",
+    "reviews": [
+     "6bvhda"
+    ],
+    "pattern": "A",
+    "secondary": [],
+    "declared_families": [
+     "openai",
+     "anthropic"
+    ],
+    "stack_class": "OpenAI + Claude",
+    "lean": "with",
+    "artifact": "Tariolle/brocard-ramanujan"
+   },
+   {
+    "problem": 509,
+    "date": "2026-12-16",
+    "reviews": [
+     "ffvz79"
+    ],
+    "pattern": "E",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": "Leo66Gao/solved-conjectures"
+   },
+   {
+    "problem": 813,
+    "date": "2026-12-17",
+    "reviews": [
+     "228abt"
+    ],
+    "pattern": "D",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": null
+   },
+   {
+    "problem": 690,
+    "date": "2026-12-18",
+    "reviews": [
+     "pt3gyd"
+    ],
+    "pattern": "C",
+    "secondary": [
+     "D"
+    ],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": "kimihiro64/erdos-690-prime-factor-unimodality"
+   },
+   {
+    "problem": 1170,
+    "date": "2026-12-18",
+    "reviews": [
+     "czza6n"
+    ],
+    "pattern": "B",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "later",
+    "artifact": "dotcsv/ErdosProblems",
+    "lean_supplied": "2026-12-20"
+   },
+   {
+    "problem": 573,
+    "date": "2026-12-19",
+    "reviews": [
+     "ruy5bd"
+    ],
+    "pattern": "D",
+    "secondary": [],
+    "declared_families": [],
+    "stack_class": "No AI declared",
+    "lean": "none",
+    "artifact": "arXiv:2612.27630"
+   },
+   {
+    "problem": 918,
+    "date": "2026-12-20",
+    "reviews": [
+     "w7bjbd"
+    ],
+    "pattern": "B",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": "dotcsv/ErdosProblems"
+   },
+   {
+    "problem": 919,
+    "date": "2026-12-20",
+    "reviews": [
+     "jhvjxb"
+    ],
+    "pattern": "B",
+    "secondary": [
+     "A"
+    ],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": "dotcsv/ErdosProblems"
+   },
+   {
+    "problem": 691,
+    "date": "2026-12-21",
+    "reviews": [
+     "p4cp87"
+    ],
+    "pattern": "C",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": "jsanchezs/erdos-691"
+   },
+   {
+    "problem": 773,
+    "date": "2026-12-21",
+    "reviews": [
+     "hezj6x"
+    ],
+    "pattern": "D",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": "GitDrippin/Erdos773"
+   },
+   {
+    "problem": 1020,
+    "date": "2026-12-22",
+    "reviews": [
+     "cfk54v"
+    ],
+    "pattern": "D",
+    "secondary": [],
+    "declared_families": [
+     "anthropic",
+     "openai",
+     "google"
+    ],
+    "stack_class": "OpenAI + Claude + Gemini",
+    "lean": "with",
+    "artifact": "rasmushjulskov/erdos-matching-conjecture"
+   },
+   {
+    "problem": 1176,
+    "date": "2026-12-22",
+    "reviews": [
+     "5xek6z"
+    ],
+    "pattern": "B",
+    "secondary": [],
+    "declared_families": [
+     "anthropic",
+     "openai"
+    ],
+    "stack_class": "OpenAI + Claude",
+    "lean": "with",
+    "artifact": "jrusakie/erdos-1176"
+   },
+   {
+    "problem": 361,
+    "date": "2026-12-23",
+    "reviews": [
+     "br8uwv"
+    ],
+    "pattern": "E",
+    "secondary": [],
+    "declared_families": [
+     "openai",
+     "anthropic",
+     "google"
+    ],
+    "stack_class": "OpenAI + Claude + Gemini",
+    "lean": "with",
+    "artifact": "daizisheng/erdos-361"
+   },
+   {
+    "problem": 1086,
+    "date": "2026-12-24",
+    "reviews": [
+     "0lw120"
+    ],
+    "pattern": "D",
+    "secondary": [],
+    "declared_families": [
+     "openai"
+    ],
+    "stack_class": "OpenAI only",
+    "lean": "with",
+    "artifact": null
+   },
+   {
+    "problem": 1167,
+    "date": "2026-12-24",
+    "reviews": [
+     "ww4yez",
+     "nfx4hg"
+    ],
+    "pattern": "B",
+    "secondary": [
+     "f"
+    ],
+    "declared_families": [
+     "anthropic",
+     "openai"
+    ],
+    "stack_class": "OpenAI + Claude",
+    "lean": "with",
+    "artifact": "jrusakie/erdos-1167"
+   },
+   {
+    "problem": 338,
+    "date": "2026-12-26",
+    "reviews": [
+     "uwj4d7"
+    ],
+    "pattern": "C",
+    "secondary": [
+     "f"
+    ],
+    "declared_families": [
+     "openai",
+     "anthropic"
+    ],
+    "stack_class": "OpenAI + Claude",
+    "lean": "with",
+    "artifact": "Javilop/erdos-338-restricted-order"
+   },
+   {
+    "problem": 598,
+    "date": "2026-12-26",
+    "reviews": [
+     "pbs8rg"
+    ],
+    "pattern": "B",
+    "secondary": [
+     "A",
+     "f"
+    ],
+    "declared_families": [
+     "openai",
+     "anthropic"
+    ],
+    "stack_class": "OpenAI + Claude",
+    "lean": "later",
+    "artifact": "Javilop/erdos-598-independence",
+    "lean_supplied": "2026-12-27"
+   }
+  ],
+  "pattern_counts": {
+   "A": 5,
+   "B": 9,
+   "C": 4,
+   "D": 7,
+   "E": 7
+  },
+  "stack_class_counts": {
+   "Claude only": 2,
+   "Devin": 1,
+   "No AI declared": 2,
+   "OpenAI + Claude": 6,
+   "OpenAI + Claude + Gemini": 3,
+   "OpenAI + Gemini": 2,
+   "OpenAI only": 15,
+   "Undisclosed internal system": 1
+  },
+  "lean_counts": {
+   "later": 2,
+   "none": 3,
+   "with": 27
+  },
+  "openai_declared": 26,
+  "multi_family": [
+   338,
+   361,
+   398,
+   592,
+   598,
+   708,
+   1020,
+   1033,
+   1139,
+   1167,
+   1176
+  ],
+  "classified_wins_dated_1221_to_1226": [
+   338,
+   361,
+   598,
+   691,
+   773,
+   1020,
+   1086,
+   1167,
+   1176
+  ],
+  "multi_family_dated_1221_to_1226": [
+   338,
+   361,
+   598,
+   1020,
+   1167,
+   1176
+  ]
+ },
+ "added_by_recheck": [
+  {
+   "date": "2026-12-27",
+   "problem": 99,
+   "review": "xqwbzg"
+  },
+  {
+   "date": "2026-12-27",
+   "problem": 100,
+   "review": "fr2wze"
+  },
+  {
+   "date": "2026-12-22",
+   "problem": 739,
+   "review": "96a4h8"
+  },
+  {
+   "date": "2026-12-21",
+   "problem": 910,
+   "review": "wndbpu"
+  }
+ ],
+ "review_followups": {
+  "verdict_raised_on_the_winning_page": [
+   {
+    "problem": 691,
+    "review": "p4cp87",
+    "first": "PARTIAL",
+    "final": "VERIFIED"
+   },
+   {
+    "problem": 910,
+    "review": "wndbpu",
+    "first": "UNVERIFIED",
+    "final": "VERIFIED"
+   },
+   {
+    "problem": 739,
+    "review": "96a4h8",
+    "first": "PARTIAL",
+    "final": "VERIFIED"
+   },
+   {
+    "problem": 99,
+    "review": "xqwbzg",
+    "first": "PARTIAL",
+    "final": "VERIFIED"
+   },
+   {
+    "problem": 100,
+    "review": "fr2wze",
+    "first": "PARTIAL",
+    "final": "VERIFIED"
+   }
+  ],
+  "other_followups": [
+   {
+    "problem": 509,
+    "review": "ffvz79",
+    "kind": "revised proof resubmitted; supersedes submission mswnvc"
+   },
+   {
+    "problem": 1167,
+    "reviews": [
+     "ww4yez",
+     "nfx4hg"
+    ],
+    "kind": "earlier versions superseded (mfzz9w PARTIAL, k46v7w, ce3qa3); second winning row lowers the hypothesis"
+   },
+   {
+    "problem": 1170,
+    "review": "czza6n",
+    "kind": "verdict unchanged; Lean project supplied after the verdict and checked on 2026-12-20"
+   },
+   {
+    "problem": 1020,
+    "review": "cfk54v",
+    "kind": "verdict unchanged; v3.0.0 removes the compiled-program premise of v2.0.0"
+   }
+  ]
+ },
+ "benchmark": {
+  "name": "FrontierMath Erdos",
+  "paper": "arXiv:2609.25050",
+  "statements": 68,
+  "default_budget_usd": 300,
+  "default_hours": 72,
+  "single_attempt_resolved": [
+   {
+    "model": "gpt-6.3-astra",
+    "resolved": 21
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "resolved": 8
+   },
+   {
+    "model": "gpt-6.2-astra (release attempt)",
+    "resolved": 8
+   },
+   {
+    "model": "gemini-4-neon",
+    "resolved": 5
+   },
+   {
+    "model": "gpt-6-astra",
+    "resolved_by_run": [
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "model": "gpt-6.1-sol",
+    "resolved": 3,
+    "note": "incomplete log"
+   },
+   {
+    "model": "claude-opus-5-5",
+    "resolved": 2
+   },
+   {
+    "model": "claude-fable-5-2",
+    "resolved": 2
+   },
+   {
+    "model": "claude-sonnet-5-5",
+    "resolved": 2
+   },
+   {
+    "model": "gemini-4-hydrogen",
+    "resolved": 2
+   },
+   {
+    "model": "gemini-4-carbon",
+    "resolved": 2
+   },
+   {
+    "model": "gemini-4-argon",
+    "resolved": 1
+   },
+   {
+    "model": "gpt-6-sol",
+    "resolved": 1
+   },
+   {
+    "model": "gpt-6.1-terra",
+    "resolved": 1
+   }
+  ],
+  "scaling_gpt_6_2_astra": [
+   {
+    "configuration": "one leaderless 32-member swarm",
+    "units": 1,
+    "usd_per_unit": 9600,
+    "usd_per_statement": 9600,
+    "resolved": 17
+   },
+   {
+    "configuration": "two leaderless 16-member swarms",
+    "units": 2,
+    "usd_per_unit": 4800,
+    "usd_per_statement": 9600,
+    "resolved": 15
+   },
+   {
+    "configuration": "one long trajectory",
+    "units": 1,
+    "usd_per_unit": 9600,
+    "usd_per_statement": 9600,
+    "resolved": 14
+   },
+   {
+    "configuration": "fourteen leaderless 4-member swarms",
+    "units": 14,
+    "usd_per_unit": 1200,
+    "usd_per_statement": 16800,
+    "resolved": 13
+   },
+   {
+    "configuration": "one 32-member tree swarm (root, 5 managers, 26 members)",
+    "units": 1,
+    "usd_per_unit": 9600,
+    "usd_per_statement": 9600,
+    "resolved": 11
+   },
+   {
+    "configuration": "32 independent attempts",
+    "units": 32,
+    "usd_per_unit": 300,
+    "usd_per_statement": 9600,
+    "resolved": 10
+   }
+  ]
+ },
+ "repositories": [
+  {
+   "repo": "kimihiro64/erdos-690-prime-factor-unimodality",
+   "problem": 690,
+   "commits": 1266,
+   "first": "2026-09-17",
+   "last": "2026-11-09"
+  },
+  {
+   "repo": "jrusakie/erdos-1167",
+   "problem": 1167,
+   "commits": 71,
+   "first": "2026-12-21",
+   "last": "2026-12-24",
+   "commits_after_first_recorded_verdict_same_day": 38
+  },
+  {
+   "repo": "GitDrippin/Erdos773",
+   "problem": 773,
+   "commits": 22,
+   "first": "2026-12-12",
+   "last": "2026-12-22"
+  },
+  {
+   "repo": "Javilop/erdos-338-restricted-order",
+   "problem": 338,
+   "commits": 21,
+   "first": "2026-12-25",
+   "last": "2026-12-30",
+   "commits_through_2026_12_26": 12
+  },
+  {
+   "repo": "Toktatop/erdos-595",
+   "problem": 595,
+   "commits": 10,
+   "first": "2026-12-14",
+   "last": "2026-12-15"
+  },
+  {
+   "repo": "rasmushjulskov/erdos-matching-conjecture",
+   "problem": 1020,
+   "commits": 8,
+   "first": "2026-12-20",
+   "last": "2026-12-28"
+  },
+  {
+   "repo": "jsanchezs/erdos-691",
+   "problem": 691,
+   "commits": 3,
+   "first": "2026-12-21",
+   "last": "2026-12-22"
+  },
+  {
+   "repo": "spiderduckpig/erdos-567",
+   "problem": 567,
+   "commits": 3,
+   "first": "2026-12-26",
+   "last": "2026-12-26"
+  },
+  {
+   "repo": "DavidAvezzano/erdos-98-lean",
+   "problem": 98,
+   "commits": 1,
+   "first": "2026-12-24",
+   "last": "2026-12-24"
+  }
+ ],
+ "registry": {
+  "revision": 4680,
+  "results": 4677,
+  "projects": 3496
+ }
+}

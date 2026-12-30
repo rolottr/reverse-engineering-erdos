@@ -1,0 +1,30 @@
+name = "erdos-result-template"
+version = "0.1.0"
+defaultTargets = ["Solution", "Witnesses", "UpstreamCheck"]
+
+# Before running `lake update` and committing `lake-manifest.json`, uncomment and set `rev`
+# to the exact 40-character lowercase Git commit SHA you verified (never a floating branch).
+# Keep `mathlib` last so transitive dependency versions match `formal_conjectures`.
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+# rev = "<40-hex-commit-sha-of-formal-conjectures>"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+# rev = "<40-hex-commit-sha-of-mathlib4>"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Witnesses"
+
+[[lean_lib]]
+name = "UpstreamCheck"
+
+# Materialize `Challenge.lean.tmpl` to `Challenge.lean` and uncomment this target ONLY
+# when running `leanprover/comparator` (which loads Challenge and Solution in separate environments).
+# [[lean_lib]]
+# name = "Challenge"

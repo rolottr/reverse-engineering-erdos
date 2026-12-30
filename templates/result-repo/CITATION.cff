@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using these metadata."
+title: "<Title: What Is Proved> (Erdős Problem #<N>)"
+type: software
+version: "<0.1.0>"
+date-released: "<YYYY-MM-DD>"
+license: "Apache-2.0"
+repository-code: "https://github.com/<owner>/<repo>"
+authors:
+  - alias: "<GitHub handle>"
+    # given-names: "<optional>"
+    # family-names: "<optional>"
+abstract: >-
+  <Two or three sentences summarizing what is proved, how it was mechanically verified
+  (Lean 4 kernel, bridge, axiom audit, independent checks), and what stays open.>
+keywords:
+  - Erdős problems
+  - Lean 4
+  - formal mathematics
